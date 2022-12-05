@@ -16,6 +16,10 @@ Fields in pokemon personals are able to be right clicked and applied to all mons
 
 `Form` is 0 indexed
 
+`Heal?` determined whether or not the player is healed after battle.
+
+The Item and Moves checkboxes control whether or not the trainer pokemon use custom moves or held items. Moves will default to the latest 4 learnset moves and held items default to nothing.
+
 Autofill Learnset Moves will autofill with the latest up to 4 moves learned by the pokemon at that level. 
 
 ## Encounters
@@ -43,7 +47,7 @@ You can right click on a season icon to copy it's data to the other seasons.
 
 `Recoil %` is generally how much % recoil a move causes out of 100. The exceptions are lifesteal moves have a recoil value of 206. Headsmash in bw2 have a recoil value of 32. 
 
-`Animation ID` is the animation file a move uses. This defaults to the move id. Changing this will overwrite the current file to copy the animation file of the id supplied. This will erase the current animation data and is irreversible unless you have a backup or reload the rom. 
+`Animation ID` is the animation file a move uses. This defaults to the move id. Changing this will overwrite the current file to copy the animation file of the id supplied. This will erase the current animation data and is irreversible unless you have a backup or reload the rom. Edits to this value only supported for BW2. 
 
 ### Move Expansion
 
