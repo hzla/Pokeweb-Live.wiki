@@ -2,6 +2,8 @@
 
 Clicking Export Docs on the top right will export documentation for the current project to Pokeweb/Documentation. You must click Export Calc first if you want location data in your trainer documentation. 
 
+`Pokeweb/calculator_settings.json` contains settings for both the showdown exporter and documentation exporter.
+
 `pokedex.txt` is a list of all pokemon and their learnsets, and evolutions. Any changes differing from vanilla data will also be shown. 
 
 `moves.txt` is a list of all moves differing from their vanilla values
