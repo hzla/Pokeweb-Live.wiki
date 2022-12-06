@@ -1,6 +1,6 @@
 ## Exporting Documentation
 
-Clicking Export Docs on the top right will export documentation for the current project to Pokeweb/Documentation. You must click Export Calc first if you want location data in your trainer documentation. 
+Clicking Export Docs on the top right will export documentation for the current project to Pokeweb/Documentation. 
 
 `Pokeweb/calculator_settings.json` contains settings for both the showdown exporter and documentation exporter.
 
