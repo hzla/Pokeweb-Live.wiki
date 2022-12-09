@@ -51,7 +51,7 @@ You can right click on a season icon to copy it's data to the other seasons.
 
 ### Move Expansion
 
-Additional move slots can be added by adjusting expansion_settings.json. This only expands the move and move animation data. You will have to expand the necessary text banks yourself. Currently only tested on BW2. 
+Additional move slots can be added by adjusting expansion_settings.json. This only expands the move and move animation data. You will have to expand the necessary text banks yourself. Settings must be set before loading a rom. Currently only tested on BW2. 
 
 ## TMs
 
