@@ -5,7 +5,7 @@ Make sure you have ruby and python installed correctly. There are installers inc
 
 ### I see "Errno::ENOENT at /headers" in red after trying to load my rom. 
 
-Make sure your rom name doesn't contain spaces or special characters. "Black2.nds" is okay. "Black (2).nds" is not okay.
+Make sure your rom name doesn't contain spaces or special characters. "Black2.nds" is okay. "Black (2).nds" is not okay. Also make sure the commands "bundle install" and "pip3 install ndspy" ran without errors.
 
 
 ### I still can't load my rom even though it doesn't contain spaces or special characters or something else is wrong.
