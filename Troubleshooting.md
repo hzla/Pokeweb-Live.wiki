@@ -16,6 +16,11 @@ Make sure you are using an American/English rom. Also, if you've added or delete
 
 If you just loaded a rom, you will have to wait a few seconds before the editor will load properly. Try refreshing the page.
 
+### My rom loaded, but some of the editors are giving errors.
+
+Go to your terminal/powershell, do a search (cntrl + f) for "codecs.charmap". If you find it, it means you will have to use another version of pokeweb. Go back to https://github.com/hzla/Pokeweb and click on "main" on the top right. Then click on "stable-notexteditor" to switch to that branch. Then you can redownload the zip file and follow the steps to run. You can skip "bundle install" and "pip install ndspy" if you have already run those commands successfully. 
+
+
 ### My issue wasn't addressed above
 
 Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). And send the contents of window to hzla#2906 on discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
