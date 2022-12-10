@@ -7,10 +7,14 @@ Make sure you have ruby and python installed correctly. There are installers inc
 
 Make sure your rom name doesn't contain spaces or special characters. "Black2.nds" is okay. "Black (2).nds" is not okay. Also make sure the commands "bundle install" and "pip3 install ndspy" ran without errors.
 
+### The icons on pokemon editors don't do anything.
 
-### I still can't load my rom even though it doesn't contain spaces or special characters or something else is wrong.
+Make sure you are using an American/English rom. Also, if you've added or deleted data from the arm9 of the rom using another editor, pokeweb might not load it properly. 
+
+### My issue wasn't addressed above
 
 Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). And send the contents of window to hzla#2906 on discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
+
 
 
 
