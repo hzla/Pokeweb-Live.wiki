@@ -11,6 +11,11 @@ Make sure your rom name doesn't contain spaces or special characters. "Black2.nd
 
 Make sure you are using an American/English rom. Also, if you've added or deleted data from the arm9 of the rom using another editor, pokeweb might not load it properly. 
 
+
+### I clicked on an editor in the navbar and I get an error
+
+If you just loaded a rom, you will have to wait a few seconds before the editor will load properly. Try refreshing the page.
+
 ### My issue wasn't addressed above
 
 Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). And send the contents of window to hzla#2906 on discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
