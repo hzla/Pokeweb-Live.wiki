@@ -20,4 +20,4 @@ Additional settings can be found in pokeweb/calculator_settings.json.
 ```
 
 
-If you would like to share the calculator after importing your set data, you can send the public/dist folder and anyone can run the calculator by runnning index.html in their browser. 
+If you would like to share the calculator after importing your set data, click "Publish Calc" on the top right of the nav bar. This can only be done 10 times per day as that is API limit of the service used to store the calc data. The first load the calculator takes around 30 seconds but all loads after that are instant. 
