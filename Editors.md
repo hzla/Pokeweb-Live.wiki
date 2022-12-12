@@ -78,6 +78,8 @@ Settings script_id to 3000 + trainer_id will cause it to use the global trainer 
 Directions go from 0-3. [Up, Down, Left, Right]
 
 Movements are as follows:
+
+```
 2,Looking AROUND (randomly)
 3,Walking AROUND randomly till max
 4,Looking UP and DOWN
@@ -98,7 +100,7 @@ Movements are as follows:
 19,Looking UP, RIGHT, DOWN, LEFT (clockwise)
 31,Running DOWN till max, RIGHT till max; then returns + repeats
 32,Running RIGHT till max, UP till max; then returns + repeats
-
+```
 
 
 
