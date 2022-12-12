@@ -5,8 +5,8 @@
 - [The icons on pokemon editors don't do anything.](##the-icons-on-pokemon-editors-dont-do-anything)
 - [I clicked on an editor in the navbar and I get an error.](#i-clicked-on-an-editor-in-the-navbar-and-i-get-an-error)
 - [My rom loaded, but some of the editors are giving errors.](#my-rom-loaded-but-some-of-the-editors-are-giving-errors)
-- [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 - [I'm trying to import a rom that's been edited by SwissArmyKnife.](#im-trying-to-import-a-rom-thats-been-edited-by-swissarmyknife)
+- [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
 
 ## The commands "bundle install" or "pip install ndspy" are not working.
