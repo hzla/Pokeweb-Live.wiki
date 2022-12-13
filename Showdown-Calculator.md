@@ -25,7 +25,11 @@ Additional settings can be found in pokeweb/calculator_settings.json.
 If you would like to share the calculator after importing your set data, click "Publish Calc" on the top right of the nav bar. Then follow these steps.
 
 Step 1: Copy the data on the next screen 
+
 Step 2: Go to https://www.npoint.io/ and click 'Create Json Bin' 
+
 Step 3: Paste your data onto the left and click Save on the top right 
+
 Step 4: Copy the characters after /docs/ in the URL 
+
 Step 5: Your calculator is now available at: https://hzla.github.io/Dynamic-Calc/?data=REPLACE_THIS_WITH_DATA_FROM_STEP_4&gen=5
