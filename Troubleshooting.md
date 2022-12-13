@@ -58,7 +58,7 @@ Delete the above lines and save the file.
 
 ## My issue wasn't addressed above
 
-Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). And send the contents of window to hzla#2906 on discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
+Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). Send the contents of window to #pokeweb-support on the DS Hacking discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
 
 
 
