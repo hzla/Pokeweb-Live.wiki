@@ -19,5 +19,13 @@ Additional settings can be found in pokeweb/calculator_settings.json.
 }
 ```
 
+## Publishing Calculator
 
-If you would like to share the calculator after importing your set data, click "Publish Calc" on the top right of the nav bar. This can only be done 10 times per day as that is API limit of the service used to store the calc data. The first load the calculator takes around 30 seconds but all loads after that are instant. 
+
+If you would like to share the calculator after importing your set data, click "Publish Calc" on the top right of the nav bar. Then follow these steps.
+
+Step 1: Copy the data on the next screen 
+Step 2: Go to https://www.npoint.io/ and click 'Create Json Bin' 
+Step 3: Paste your data onto the left and click Save on the top right 
+Step 4: Copy the characters after /docs/ in the URL 
+Step 5: Your calculator is now available at: https://hzla.github.io/Dynamic-Calc/?data=REPLACE_THIS_WITH_DATA_FROM_STEP_4&gen=5
