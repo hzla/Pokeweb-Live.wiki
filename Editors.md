@@ -71,7 +71,7 @@ The odds for these slots can be adjusted by clicking on Edit Odds, on the righth
 
 The overworld editor is accessed by going to the headers page and clicking on the overworlds_id field in the map header. Or if you know the id of the overworld file you want to edit, you can go to localhost:4567/overworld/:id. As of now, only npcs are editable. 
 
-Npcs are displayed relative to each other with the white box giving a rough estimate of how large the map is. Click on an npc to see its information in the sidebar. You can also use the arrow keys to move the npc. 
+Hover your cursor over a tile to see the permission info for the tile. Click on an npc to see info in the sidebar. Npcs can also be moved using the arrow keys on your keyboard.
 
 Settings script_id to 3000 + trainer_id will cause it to use the global trainer battle script. Replace 3000 with 5000 for doubles.
 
