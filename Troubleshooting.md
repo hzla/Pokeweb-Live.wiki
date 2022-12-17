@@ -13,6 +13,10 @@
 
 Make sure you have ruby and python installed correctly. There are installers included with the main repo for windows. You can click those to run them individually and then try the above commands again. 
 
+## I see Server handler (thin,puma,reel,HTTP,webrick) not found. (RuntimeError) after typing "ruby routes.rb
+
+run `gem install webrick` and then retry `ruby routes.rb`
+
 
 ## I see "Errno::ENOENT at /headers" in red after trying to load my rom. 
 
