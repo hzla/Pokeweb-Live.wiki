@@ -102,7 +102,9 @@ Movements are as follows:
 32,Running RIGHT till max, UP till max; then returns + repeats
 ```
 
+## Texts
 
+To enable the text editor, open session_settings.json and change “text_editor” from “false” to “true”. You will need dotnetcore3.1 which should come preinstalled for windows. If you are on macos, download and install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-3.1.32-macos-x64-installer).
 
 
 
