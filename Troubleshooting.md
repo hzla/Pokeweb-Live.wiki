@@ -61,6 +61,10 @@ Navigate to the folder specified in location. You may need to enable showing hid
 ```
 Delete the above lines and save the file. 
 
+## My rom is crashing after exporting
+
+If your rom has been been edited by other tools before, try setting "output_arm9" to "false" in session_settings.json. This value is set to "false" by default. 
+
 ## My issue wasn't addressed above
 
 Go to your terminal or powershell/cmd where you have Pokeweb running. Copy paste the contents of the entire window (cntrl + a to select all). Send the contents of window to #pokeweb-support on the DS Hacking discord. Also include what version you are rom hacking (BW or BW2) and your operating system (mac or windows). 
