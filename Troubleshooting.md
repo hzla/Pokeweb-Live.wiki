@@ -7,6 +7,7 @@
 - [I clicked on an editor in the navbar and I get an error.](#i-clicked-on-an-editor-in-the-navbar-and-i-get-an-error)
 - [My rom loaded, but some of the editors are giving errors.](#my-rom-loaded-but-some-of-the-editors-are-giving-errors)
 - [I'm trying to import a rom that's been edited by SwissArmyKnife.](#im-trying-to-import-a-rom-thats-been-edited-by-swissarmyknife)
+- [My rom is crashing after exporting](#my-rom-is-crashing-after-exporting)
 - [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
 
