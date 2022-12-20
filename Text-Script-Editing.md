@@ -15,4 +15,9 @@ Windows should only require dotnetcore3.1 which should already be included so no
 Download and install from here https://dotnet.microsoft.com/en-us/download/dotnet/3.1
 
 
+## Script Editor
+
+--TODO
+
+
 
