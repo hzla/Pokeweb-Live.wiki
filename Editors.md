@@ -18,9 +18,14 @@ Fields in pokemon personals are able to be right clicked and applied to all mons
 
 `Heal?` determined whether or not the player is healed after battle.
 
+`Gender` defaults to the gender of the trainer, or the more common gender for that pokemon as defined in the personal editor.
+
 The Item and Moves checkboxes control whether or not the trainer pokemon use custom moves or held items. Moves will default to the latest 4 learnset moves and held items default to nothing.
 
 Autofill Learnset Moves will autofill with the latest up to 4 moves learned by the pokemon at that level. 
+
+The Purple "Toggle Single NPC Doubles Battles" button enables you to set a standard trainer as a double battle without giving them a partner npc. A standard trainer is defined as a trainer who's battle is started using the global trainer battle script. If you do not toggle this to "true" setting a standard trainer as a double battle will crash the game. 
+By setting this to true, pokeweb will overwrite the global script 1239 to remove the check for a partner npc. This will also overwrite any changes you may have made yourself to script 1239. 
 
 ## Encounters
 
@@ -71,7 +76,9 @@ The odds for these slots can be adjusted by clicking on Edit Odds, on the righth
 
 The overworld editor is accessed by going to the headers page and clicking on the overworlds_id field in the map header. Or if you know the id of the overworld file you want to edit, you can go to localhost:4567/overworld/:id. As of now, only npcs are editable. 
 
-Hover your cursor over a tile to see the permission info for the tile. Click on an npc to see info in the sidebar. Npcs can also be moved using the arrow keys on your keyboard.
+Hover your cursor over a tile to see the permission info for the tile. You can click a tile to edit the permission flags and movement flags. If you want to edit a tile under an npc, move the npc, edit the tile, then move the npc back.
+
+Click on an npc to see info in the sidebar. Npcs can also be moved using the arrow keys on your keyboard. You can also add and delete npcs but beware as all changes are saved automatically so make frequent backups. 
 
 Settings script_id to 3000 + trainer_id will cause it to use the global trainer battle script. Replace 3000 with 5000 for doubles.
 
