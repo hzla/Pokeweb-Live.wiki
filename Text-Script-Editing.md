@@ -19,14 +19,14 @@ Download and install from here https://dotnet.microsoft.com/en-us/download/dotne
 
 Scripts can be accessed from the overworlds editor which is accessed from opening up a header from the headers tab. Alternatively, you can go to localhost:4567/scripts/SCRIPT_ID to open up the script. You can also manually save by going to localhost:4567/scripts/SCRIPT_ID/save 
 
-
-Follow the instructions here to install devkitARM https://devkitpro.org/wiki/Getting_Started
-
-
-For mac os you can follow the following instructions:
+### For Windows and Mac
 
 Download and install from here https://dotnet.microsoft.com/en-us/download/dotnet/3.1 if you haven't already for the text editor
+Follow the instructions here to install devkitARM https://devkitpro.org/wiki/Getting_Started
 
+### For Mac
+
+For mac os you can also follow the following instructions:
 run `xcode-select --install` to install xcode tools
 
 go to https://github.com/devkitPro/pacman/releases/tag/v1.0.2 and download and run pkg
