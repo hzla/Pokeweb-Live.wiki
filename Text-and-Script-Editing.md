@@ -1,6 +1,6 @@
 # Text/Script Editing
 
-The text editor and script editor uses PlatinumMaster's [BeaterText](https://github.com/PlatinumMaster/BeaterText) and [BeaterScript](https://github.com/PlatinumMaster/BeaterScript). This means you will have to install the dependencies for these programs if you are on macos.
+The text editor and script editor uses PlatinumMaster's [BeaterText](https://github.com/PlatinumMaster/BeaterText) and [BeaterScript](https://github.com/PlatinumMaster/BeaterScript). This means you will have to install the dependencies for these programs if you are on macos. Not availalble online
 
 ## Text Editor
 
