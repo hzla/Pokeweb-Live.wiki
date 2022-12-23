@@ -16,11 +16,11 @@ Fields in pokemon personals are able to be right clicked and applied to all mons
 
 `Form` is 0 indexed
 
-`Heal?` determined whether or not the player is healed after battle.
+`Heal?` determins whether or not the player is healed after battle. 0 for no 1 for yes
 
 `Gender` defaults to the gender of the trainer, or the more common gender for that pokemon as defined in the personal editor.
 
-The Item and Moves checkboxes control whether or not the trainer pokemon use custom moves or held items. Moves will default to the latest 4 learnset moves and held items default to nothing.
+The Item and Moves checkboxes control whether or not the trainer pokemon use custom moves or held items. Moves will default to the latest 4 learnset moves and held items default to nothing. Setting a move or item will automatically check these boxes.
 
 Autofill Learnset Moves will autofill with the latest up to 4 moves learned by the pokemon at that level. 
 
@@ -29,9 +29,9 @@ By setting this to true, pokeweb will overwrite the global script 1239 to remove
 
 ## Encounters
 
-`Form` is 0 indexed
+`Form` is 0 indexed. 0 for base form, 1 for the first alt form etc. To check number corresponds to which form, you can check the order in the personal editor. 
 
-You can right click on a season icon to copy it's data to the other seasons.
+You can right click on a season icon to copy its data to the other seasons.
 
 ## Moves
 
@@ -52,15 +52,17 @@ You can right click on a season icon to copy it's data to the other seasons.
 
 `Recoil %` is generally how much % recoil a move causes out of 100. The exceptions are lifesteal moves have a recoil value of 206. Headsmash in bw2 have a recoil value of 32. 
 
+`Priority` goes from values 0-255. A move with +1 priority should have a value of 1. A move with -1 priority should have a value of 255. +2 is 2 and -2 is 254 and so forth. 
+
 `Animation ID` is the animation file a move uses. This defaults to the move id. Changing this will overwrite the current file to copy the animation file of the id supplied. This will erase the current animation data and is irreversible unless you have a backup or reload the rom. Edits to this value only supported for BW2. 
 
 ### Move Expansion
 
-Additional move slots can be added by adjusting expansion_settings.json. This only expands the move and move animation data. You will have to expand the necessary text banks yourself. Settings must be set before loading a rom. Currently only tested on BW2. 
+Additional move slots can be added by adjusting expansion_settings.json. This only expands the move and move animation data. You will have to expand the necessary text banks yourself. Settings must be set before loading a rom. Currently only tested on BW2. Not available online.
 
 ## TMs
 
-Tms edits are by default not exported unless you set output_arm9 in session_settings.json to true
+Tms edits are by default not exported unless you set output_arm9 in session_settings.json to true. Not available online.
 
 ## Items
 
@@ -111,7 +113,7 @@ Movements are as follows:
 
 ## Texts
 
-To enable the text editor, open session_settings.json and change “text_editor” from “false” to “true”. You will need dotnetcore3.1 which should come preinstalled for windows. If you are on macos, download and install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-3.1.32-macos-x64-installer).
+To enable the text editor, open session_settings.json and change “text_editor” from “false” to “true”. You will need dotnetcore3.1 which should come preinstalled for windows. If you are on macos, download and install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-3.1.32-macos-x64-installer). Not available online.
 
 
 
