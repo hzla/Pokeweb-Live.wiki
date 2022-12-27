@@ -15,6 +15,9 @@
 
 Make sure you have ruby and python installed correctly. There are installers included with the main repo for windows. You can click those to run them individually and then try the above commands again. 
 
+If your system is having trouble locating ndspy try installing by running 
+`python3 -m pip install ndspy` or `python -m pip install ndspy`  
+
 ## I see Server handler (thin,puma,reel,HTTP,webrick) not found. (RuntimeError) after typing "ruby routes.rb
 
 run `gem install webrick` and then retry `ruby routes.rb`
