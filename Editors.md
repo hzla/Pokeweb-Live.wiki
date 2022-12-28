@@ -10,7 +10,7 @@ Fields in pokemon personals are able to be right clicked and applied to all mons
 
 ## Trainers
 
-`Ability Slot` is a 0 indexed value. 0 is ability 1, 1 is ability 2, 2 is the hidden ability. 
+`Ability Slot` 0 is random between ability 1 and 2, 1 is ability 1, 2 is ability 2, 3 is ability 3. 
 
 `IVs` go from 0-255. After setting an IV you can click on the IV field label to view a list of natures for all possilbe IVs.
 
