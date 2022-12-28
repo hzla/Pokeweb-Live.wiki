@@ -4,6 +4,12 @@ Included below is information about the various editors that is not immediately 
 
 Anything that is a teal color is designed to be edited. If the value entered is not valid, the field will flash red and the value will not save. Otherwise, all changes are applied saved automatically.
 
+## Headers
+
+You can add encounters to a location by specifying an encounter id in the `encounters` column. If you are adding an encounter to a location that doesn't normally have encounters, you will need to also adjust the `unknown_4` value.
+
+Use `192` for indoor building encounters and `0` for town/city encounters or copy the `unknown_4` value from another header that has encounters. 
+
 ## Personals
 
 Fields in pokemon personals are able to be right clicked and applied to all mons shown on the screen. For example, you can filter with the search bar and then set all pokemon's type to a certain stat or set all ev yields to 0. 
