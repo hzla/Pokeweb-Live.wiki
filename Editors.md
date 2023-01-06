@@ -66,13 +66,13 @@ You can right click on a season icon to copy its data to the other seasons.
 
 Additional move slots can be added by adjusting expansion_settings.json. This only expands the move and move animation data. You will have to expand the necessary text banks yourself. Settings must be set before loading a rom. Currently only tested on BW2.
 
-### Move Expansion
+### Move Expansion Online
 
 On pokeweb online, you can add moves from gen 6-9 by clicking `Expand Moves` on the move editor page. This will add in move data and expand the text banks. There will be 115 filler moves starting at id 560. These moves are unusable and should be left alone. All moves will have an animation id of 0 and you will need to set the animation ids manually. Most effects will also be `none` and no unique effects from later gens are implemented. Move expansion only gives a template and you must fill in the rest of the data yourself. The expanded textbanks are 16,402,403, and 488 in bw2, and 13,202,203,286 for bw. Currently tested on both bw2 and bw.  
 
 ## TMs
 
-Tms edits are by default not exported unless you set output_arm9 in session_settings.json to true. Not available online.
+Tms edits are by default not exported unless you set output_arm9 in session_settings.json to true. 
 
 ## Items
 
@@ -123,7 +123,9 @@ Movements are as follows:
 
 ## Texts
 
-To enable the text editor, open session_settings.json and change “text_editor” from “false” to “true”. You will need dotnetcore3.1 which should come preinstalled for windows. If you are on macos, download and install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-3.1.32-macos-x64-installer). Not available online.
+To enable the text editor, open session_settings.json and change “text_editor” from “false” to “true”. You will need dotnetcore3.1 which should come preinstalled for windows. If you are on macos, download and install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-3.1.32-macos-x64-installer). 
+
+
 
 
 
