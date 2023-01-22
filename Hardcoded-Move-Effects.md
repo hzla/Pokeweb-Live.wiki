@@ -1,4 +1,4 @@
-Hardcoded move effects can be viewed at /moves/effects for BW2. On the left is a list of each move with a hard coded effect and the memory address of the code associated with that move.
+Hardcoded move effects can be viewed at /moves/effects for BW2. On the left is a list of each move with a hard coded effect and the memory address of the code associated with that move. Changes to hardcoded effects require "output_arm9" to be set to true in session_settings.json
 
 You can edit which move has a hardcoded effect by editing a move name, and it's corresponding address. 
 
