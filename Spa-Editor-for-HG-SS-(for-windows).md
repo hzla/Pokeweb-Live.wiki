@@ -15,7 +15,7 @@ EDIT_MODE=spas
 # Step 3
 
 run `rackup config` to start pokeweb and navigate to localhost:9292 
-Click `Extract spas from spa_rom.nds` on the top right.
+Click `Extract spas from spa_rom.nds` on the top left.
 Wait a few seconds as your .spa files are being extracted and parsed
 
 # Step 4
