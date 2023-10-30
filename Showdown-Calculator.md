@@ -1,4 +1,4 @@
-## Showdown Calculator (experimental)
+## Showdown Calculator
 
 Clicking Battle Calculator will export data and take you to a custom fork of the showdown battle calculator. Pokemon changes (bst, typing, nature, abilities), and move changes (base power, typing, multihit) and trainer sets are auto imported. Changes sometimes require hard refreshing (cntrl + shift + r) the browser before they appear.
 
