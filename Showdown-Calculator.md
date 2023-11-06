@@ -32,4 +32,4 @@ Step 3: Paste your data onto the left and click Save on the top right
 
 Step 4: Copy the characters after /docs/ in the URL 
 
-Step 5: Your calculator is now available at: https://hzla.github.io/Dynamic-Calc/?data=REPLACE_THIS_WITH_DATA_FROM_STEP_4&gen=5
+Step 5: Your calculator is now available at: https://hzla.github.io/Dynamic-Calc/?data=REPLACE_THIS_WITH_DATA_FROM_STEP_4&gen=5&types=5
