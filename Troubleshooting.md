@@ -13,7 +13,7 @@
 - [My issue wasn't addressed above](#my-issue-wasnt-addressed-above)
 
 
-## The commands "bundle install" or "pip install ndspy" are not working.
+## The commands `bundle install` or `pip install ndspy` are not working. Or I see `ModuleNotFoundError: No module named 'ndspy'`
 
 Make sure you have ruby and python installed correctly. There are installers included with the main repo for windows. You can click those to run them individually and then try the above commands again. 
 
