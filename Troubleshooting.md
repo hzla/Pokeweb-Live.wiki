@@ -1,6 +1,6 @@
 # Troubleshooting
 
-- [The commands "bundle install" or "pip install ndspy" are not working.](#the-commands-bundle-install-or-pip-install-ndspy-are-not-working)
+- [The commands "bundle install" or "pip install ndspy" are not working. Or I see `ModuleNotFoundError: No module named 'ndspy'`](#the-commands-bundle-install-or-pip-install-ndspy-are-not-working-or-i-see-modulenotfounderror-no-module-named-ndspy)
 - [I see Server handler (thin,puma,reel,HTTP,webrick) not found. (RuntimeError) after typing "ruby routes.rb](#i-see-server-handler-thinpumareelhttpwebrick-not-found-runtimeerror-after-typing-ruby-routesrb)
 - [I see "Errno::ENOENT at /headers" in red after trying to load my rom. ](#i-see-errnoenoent-at-headers-in-red-after-trying-to-load-my-rom)
 - [The icons on pokemon editors don't do anything.](##the-icons-on-pokemon-editors-dont-do-anything)
