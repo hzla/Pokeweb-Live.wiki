@@ -22,6 +22,20 @@ Make sure your trainer class, trainer names, and locations text file are named `
 
 ## Step 4
 
+in `pokeweb/routes.rb` line 29 and 30 you'll see 
+
+```
+		$rom_name = "projects/"
+		session[:rom_name] = "projects/"
+```
+
+add the name of your rom like so
+
+```
+		$rom_name = "projects/my_rom"
+		session[:rom_name] = "projects/my_rom"
+```
+
 Start pokeweb with `rackup config.ru` and visit `/publish_calc` in the url. You should now have a json file you can host on npoint.io
 
 
