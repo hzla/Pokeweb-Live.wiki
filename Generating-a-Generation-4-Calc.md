@@ -1,6 +1,6 @@
 ## Step 1
 
-Download and install the pokeweb prod-g4 branch from here: https://github.com/hzla/Pokeweb/tree/prod-g4. 
+Download and install the pokeweb prod-g4 branch from here: https://github.com/hzla/Pokeweb-Live/tree/prod-g4
 
 This guide assumes your rom is named `my_rom.nds`
 
