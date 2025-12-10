@@ -1,6 +1,7 @@
 ## Step 1
 
 Download and install the pokeweb prod-g4 branch from here: https://github.com/hzla/Pokeweb-Live/tree/prod-g4
+Or for hg-engine: https://github.com/hzla/Pokeweb-Live/tree/prod-g4-hgengine
 
 This guide assumes your rom is named `my_rom.nds`
 
@@ -16,7 +17,9 @@ Run the following commands:
 ## Step 3
 
 Copy paste the `pokeweb/texts` into pokeweb/projects/my_rom/texts
-If you have changed ability names, pokemon names, move names, trainer names, trainer classes, or location names in your rom, replace the text file with your modified text file. The text files can be obtained by copy pasting from DSPRE
+If you have changed ability names, pokemon names, move names, trainer names, trainer classes, or location names in your rom, replace the text file with your modified text file. The text files can be obtained by copy pasting from DSPRE.
+
+For prod-g4-hgengine branch will have the default text files from heart gold engine
 
 Make sure your trainer class, trainer names, and locations text file are named `tr_classes.txt`, `tr_names.txt`, and `locations.txt`
 
