@@ -4,7 +4,7 @@ Go to https://ddex-chi.vercel.app/
 
 Load your rom on the bottom of the screen. 
 
-Open the javascript web console. Type downloadRomBackupData("ROM_TITLE")
+Open the javascript web console. (cntrl shift j on Chrome) Type `downloadRomBackupData("ROM_TITLE")`
 
 
 ROM_TITLE should whatever you what your game is called and will be what shows up as the calc title. Make sure it's in quotes
