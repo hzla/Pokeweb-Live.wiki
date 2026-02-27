@@ -1,3 +1,24 @@
+# Method 1 (Recommended)
+
+Go to https://ddex-chi.vercel.app/
+
+Load your rom on the bottom of the screen. 
+
+Open the javascript web console. Type downloadRomBackupData("ROM_TITLE")
+
+
+ROM_TITLE should whatever you what your game is called and will be what shows up as the calc title. Make sure it's in quotes
+
+Go to npoint.io, make an account (optional but recommended), upload the contents of the downloaded file as a document. 
+
+Copy down the document id in the npoint url, the part after `/docs/`
+
+Your Calc can now be viewed at https://hzla.github.io/Dynamic-Calc-Decomps/?data=NPOINT_ID_THAT_YOU_COPIED&gen=8&switchIn=4&types=5&dmgGen=4
+
+Calc comes with vanilla mechanics and uses the type chart specified by `types=GEN_ID` IN THE URL. If you've changed more things like custom abilities/items, you will need to fork Dynamic-Calc and make the code edits yourself. 
+
+# Method 2 (Old)
+
 ## Step 1
 
 Download and install the pokeweb prod-g4 branch from here: https://github.com/hzla/Pokeweb-Live/tree/prod-g4
