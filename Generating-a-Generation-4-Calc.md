@@ -9,7 +9,7 @@ Open the javascript web console. (cntrl shift j on Chrome), scroll all the way d
 Type `downloadRomBackupData("ROM_TITLE")`
 
 
-ROM_TITLE should whatever you what your game is called and will be what shows up as the calc title. Make sure it's in quotes
+ROM_TITLE should whatever you what your game is called and will be what shows up as the calc title. Make sure it's in quotes. Platinum roms need to have "Platinum" somewhere in the title while HGSS roms need "Gold" or "Silver" somewhere in the title so the calc knows which savereader to use.
 
 Go to npoint.io, make an account (optional but recommended), upload the contents of the downloaded file as a document. 
 
