@@ -4,7 +4,8 @@ Go to https://ddex-chi.vercel.app/
 
 Load your rom on the bottom of the screen. 
 
-Open the javascript web console. (cntrl shift j on Chrome) 
+Open the javascript web console. (cntrl shift j on Chrome), scroll all the way down
+
 Type `downloadRomBackupData("ROM_TITLE")`
 
 
